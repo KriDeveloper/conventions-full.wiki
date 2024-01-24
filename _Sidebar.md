@@ -15,8 +15,27 @@
 - [1.13. 임시 변수 외에는 1 글자 이름 사용 금지](#113-임시-변수-외에는-1-글자-이름-사용-금지)
 
 ### [2. 선언 (Declarations)](https://github.com/KriDeveloper/conventions-full/wiki/2.-선언-(Declarations))
+- [2.1. 소스파일당 1개의 탑레벨 클래스를 담기](#21-소스파일당-1개의-탑레벨-클래스를-담기)
+- [2.2. static import에만 와일드 카드 허용](#22-static-import에만-와일드-카드-허용)
+- [2.3. 제한자 선언의 순서](#23-제한자-선언의-순서)
+- [2.4. 애너테이션 선언 후 새줄 사용](#24-애너테이션-선언-후-새줄-사용)
+- [2.5. 한 줄에 한 문장](#25-한-줄에-한-문장)
+- [2.6. 하나의 선언문에는 하나의 변수만](#26-하나의-선언문에는-하나의-변수만)
+- [2.7. 배열에서 대괄호는 타입 뒤에 선언](#27-배열에서-대괄호는-타입-뒤에-선언)
+- [2.8. long형 값의 마지막에 L붙이기](#28-long형-값의-마지막에-l붙이기)
+- [2.9. 특수 문자의 전용 선언 방식을 활용](#29-특수-문자의-전용-선언-방식을-활용)
+
 ### [3. 들여쓰기 (Indentation)](https://github.com/KriDeveloper/conventions-full/wiki/3.-들여쓰기-(Indentation))
+- [3.1.](
+
 ### [4. 중괄호 (Braces)](https://github.com/KriDeveloper/conventions-full/wiki/4.-중괄호-(Braces))
+- [4.1.](
+
 ### [5. 줄바꿈 (Line‐wrapping)](https://github.com/KriDeveloper/conventions-full/wiki/5.-줄바꿈-(Line‐wrapping))
+- [5.1.](
+
 ### [6. 빈 줄(Blank lines)](https://github.com/KriDeveloper/conventions-full/wiki/6.-빈-줄(Blank-lines))
+- [6.1.](
+
 ### [7. 공백 (Whitespace)](https://github.com/KriDeveloper/conventions-full/wiki/7.-공백-(Whitespace))
+- [7.1.](
