@@ -65,7 +65,7 @@
 - [7.11. 단항 연산자와 연산 대상 사이에 공백을 미삽입](https://github.com/KriDeveloper/conventions-full/wiki/7.-공백-(Whitespace)#711-단항-연산자와-연산-대상-사이에-공백을-미삽입)
 - [7.12. 주석문 기호 전후의 공백 삽입](https://github.com/KriDeveloper/conventions-full/wiki/7.-공백-(Whitespace)#712-주석문-기호-전후의-공백-삽입)
 
-### [8. 주석과 커밋 Text](https://github.com/KriDeveloper/conventions-full/wiki/6.-빈-줄(Blank-lines))
-- [6.1. package 선언 후 빈 줄 삽입](https://github.com/KriDeveloper/conventions-full/wiki/6.-빈-줄(Blank-lines)#61-package-선언-후-빈-줄-삽입)
-- [6.2. import 선언의 순서와 빈 줄 삽입](https://github.com/KriDeveloper/conventions-full/wiki/6.-빈-줄(Blank-lines)#62-import-선언의-순서와-빈-줄-삽입)
-- [6.3. 메소드 사이에 빈 줄 삽입](https://github.com/KriDeveloper/conventions-full/wiki/6.-빈-줄(Blank-lines)#63-메소드-사이에-빈-줄-삽입)
+### [8. 주석과 커밋 Text](https://github.com/KriDeveloper/conventions-full/wiki/8.-주석과-커밋-Text)
+- [8.1 일반적인 주석](https://github.com/KriDeveloper/conventions-full/wiki/8.-주석과-커밋-Text#81-일반적인-주석)
+- [8.2 특수한 주석](https://github.com/KriDeveloper/conventions-full/wiki/8.-주석과-커밋-Text#82-특수한-주석)
+- [8.3 커밋 코멘트](https://github.com/KriDeveloper/conventions-full/wiki/8.-주석과-커밋-Text#83-커밋-코멘트)
