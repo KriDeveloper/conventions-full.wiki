@@ -1,5 +1,6 @@
 ### [Home](https://github.com/KriDeveloper/conventions-full/wiki/Home)
 ### [1. 이름 (Naming)](https://github.com/KriDeveloper/conventions-full/wiki/1.-이름-(Naming))
+- [1.0. Naming 원칙 SMART](https://github.com/KriDeveloper/conventions-full/wiki/1.-이름-(Naming)#10-naming-원칙-smart)
 - [1.1. 식별자에는 영문/숫자/언더스코어만 허용](https://github.com/KriDeveloper/conventions-full/wiki/1.-이름-(Naming)#11-식별자에는-영문숫자언더스코어만-허용)
 - [1.2. 한국어 발음대로의 표기 금지](https://github.com/KriDeveloper/conventions-full/wiki/1.-이름-(Naming)#12-한국어-발음대로의-표기-금지)
 - [1.3. 대문자로 표기할 약어 명시](https://github.com/KriDeveloper/conventions-full/wiki/1.-이름-(Naming)#13-대문자로-표기할-약어-명시)
