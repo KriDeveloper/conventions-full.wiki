@@ -1,1 +1,1 @@
-![코딩 컨벤션](https://github.com/KriDeveloper/conventions-full/assets/141088980/78dbb74b-6b9f-49e9-83b1-e0dfa7bdc48b)
+![코딩 컨벤션](https://github.com/KriDeveloper/conventions-full/assets/141088980/f6cdd08e-640a-483b-ad14-87eeb8f7f807)
