@@ -13,6 +13,9 @@
 - [1.11. 상수는 대문자와 언더스코어로 구성](#111-상수는-대문자와-언더스코어로-구성)
 - [1.12. 변수에 소문자 카멜표기법 적용](#112-변수에-소문자-카멜표기법-적용)
 - [1.13. 임시 변수 외에는 1 글자 이름 사용 금지](#113-임시-변수-외에는-1-글자-이름-사용-금지)
+- [1.14. DataBase의 Table은 소문자와 언더스코어로 구성](#114-database의-table은-소문자와-언더스코어로-구성)
+- [1.15. DataBase의 View Table은 접두사로 viw_를 사용](#115-database의-view-table은-접두사로-viw_를-사용)
+- [1.16. DataBase의 Table Column은 대문자와 언더스코어로 구성](#116-database의-table-column은-대문자와-언더스코어로-구성)
 
 ### [2. 선언 (Declarations)](https://github.com/KriDeveloper/conventions-full/wiki/2.-선언-(Declarations))
 - [2.1. 소스파일당 1개의 탑레벨 클래스를 담기](#21-소스파일당-1개의-탑레벨-클래스를-담기)
