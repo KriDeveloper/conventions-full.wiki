@@ -41,10 +41,9 @@
 - [4.4. 조건/반복문에 중괄호 필수 사용](https://github.com/KriDeveloper/conventions-full/wiki/4.-중괄호-(Braces)#44-조건반복문에-중괄호-필수-사용)
 
 ### [5. 줄바꿈 (Line‐wrapping)](https://github.com/KriDeveloper/conventions-full/wiki/5.-줄바꿈-(Line‐wrapping))
-- [5.1. 최대 줄 너비는 120](https://github.com/KriDeveloper/conventions-full/wiki/5.-줄바꿈-(Line‐wrapping)#51-최대-줄-너비는-120)
-- [5.2. package,import 선언문은 한 줄로](https://github.com/KriDeveloper/conventions-full/wiki/5.-줄바꿈-(Line‐wrapping)#52-packageimport-선언문은-한-줄로)
-- [5.3. 줄바꿈 후 추가 들여쓰기](https://github.com/KriDeveloper/conventions-full/wiki/5.-줄바꿈-(Line‐wrapping)#53-줄바꿈-후-추가-들여쓰기)
-- [5.4. 줄바꿈 허용 위치](https://github.com/KriDeveloper/conventions-full/wiki/5.-줄바꿈-(Line‐wrapping)#54-줄바꿈-허용-위치)
+- [5.1. package,import 선언문은 한 줄로](https://github.com/KriDeveloper/conventions-full/wiki/5.-줄바꿈-(Line‐wrapping)#51-packageimport-선언문은-한-줄로)
+- [5.2. 줄바꿈 후 추가 들여쓰기](https://github.com/KriDeveloper/conventions-full/wiki/5.-줄바꿈-(Line‐wrapping)#52-줄바꿈-후-추가-들여쓰기)
+- [5.3. 줄바꿈 허용 위치](https://github.com/KriDeveloper/conventions-full/wiki/5.-줄바꿈-(Line‐wrapping)#53-줄바꿈-허용-위치)
 
 ### [6. 빈 줄(Blank lines)](https://github.com/KriDeveloper/conventions-full/wiki/6.-빈-줄(Blank-lines))
 - [6.1. package 선언 후 빈 줄 삽입](https://github.com/KriDeveloper/conventions-full/wiki/6.-빈-줄(Blank-lines)#61-package-선언-후-빈-줄-삽입)
