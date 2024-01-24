@@ -13,6 +13,7 @@
 - [1.11. 상수는 대문자와 언더스코어로 구성](#111-상수는-대문자와-언더스코어로-구성)
 - [1.12. 변수에 소문자 카멜표기법 적용](#112-변수에-소문자-카멜표기법-적용)
 - [1.13. 임시 변수 외에는 1 글자 이름 사용 금지](#113-임시-변수-외에는-1-글자-이름-사용-금지)
+
 ### [2. 선언 (Declarations)](https://github.com/KriDeveloper/conventions-full/wiki/2.-선언-(Declarations))
 ### [3. 들여쓰기 (Indentation)](https://github.com/KriDeveloper/conventions-full/wiki/3.-들여쓰기-(Indentation))
 ### [4. 중괄호 (Braces)](https://github.com/KriDeveloper/conventions-full/wiki/4.-중괄호-(Braces))
